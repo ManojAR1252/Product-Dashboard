@@ -1,0 +1,93 @@
+<div class="container">
+
+  <h1>PRODUCT DASHBOARD</h1>
+
+  <div class="card">
+
+    <p><strong>Product Name :</strong> {{ product.name }}</p>
+
+    <p>
+      <strong>Price :</strong>
+      {{ product.price | currency:'INR':'symbol':'1.2-2' }}
+    </p>
+
+    <p>
+      <strong>Discount :</strong>
+      {{ product.discount | percent }}
+    </p>
+
+    <p>
+      <strong>Rating :</strong>
+      {{ product.rating | number:'1.1-2' }}
+    </p>
+
+    <p>
+      <strong>Launch Date :</strong>
+      {{ product.launchDate | date:'dd-MMM-yyyy' }}
+    </p>
+
+  </div>
+
+  <div class="card">
+
+    <h2>Slice Pipe</h2>
+
+    <p>
+      {{ product.tags | slice:0:3 }}
+    </p>
+
+  </div>
+
+  <div class="card">
+
+    <h2>KeyValue Pipe</h2>
+
+    <div *ngFor="let item of stock | keyvalue">
+      {{item.key}} : {{item.value}}
+    </div>
+
+  </div>
+
+  <div class="card">
+
+    <h2>JSON Pipe</h2>
+
+    <pre>{{ product | json }}</pre>
+
+  </div>
+
+  <div class="card">
+
+    <h2>Async Pipe</h2>
+
+    <h3>
+      {{ currentTime$ | async | date:'hh:mm:ss a' }}
+    </h3>
+
+  </div>
+
+  <div class="card">
+
+    <h2>Custom Pipe</h2>
+
+    <h3>{{ product.name | productName }}</h3>
+
+  </div>
+
+  <div class="card">
+
+    <h2>Pure Pipe Example</h2>
+
+    <h3>Total Products : {{ totalProducts }}</h3>
+
+  </div>
+
+  <div class="card">
+
+    <h2>Impure Pipe Example</h2>
+
+    <h3>{{ '' | currentTime }}</h3>
+
+  </div>
+
+</div>
