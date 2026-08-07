@@ -2,6 +2,8 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.0.7.
 
+Project Link: https://product-dashboard-eight-ruddy.vercel.app/
+
 ## Development server
 
 To start a local development server, run:
